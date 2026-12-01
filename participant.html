@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff8e7">
+    <meta name="description" content="Masukkan PIN peserta BLOOMS untuk memulai petualanganmu.">
+    <title>Garden Explorer — BLOOMS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="auth.js"></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body class="portal-page participant-login-page">
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+    <header class="portal-header">
+      <nav class="portal-navigation page-shell" aria-label="Navigasi peserta">
+        <a class="brand" href="index.html" aria-label="Beranda BLOOMS" data-page-transition>
+          <span class="brand-flower" aria-hidden="true">✿</span>
+          <span>BLOOMS<span class="brand-period">.</span></span>
+        </a>
+        <div class="login-header-links">
+          <a class="login-admin-link" href="admin.html" data-page-transition><span aria-hidden="true">✿</span> Akses Admin</a>
+          <a class="portal-back" href="index.html" data-page-transition><span aria-hidden="true">←</span> Kembali ke beranda</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="portal-main participant-login-main" id="main">
+      <section class="participant-login-card" aria-labelledby="participant-login-title">
+        <div class="login-art-panel" aria-hidden="true">
+          <span class="login-orbit login-orbit-one"></span>
+          <span class="login-orbit login-orbit-two"></span>
+          <span class="login-sparkle login-sparkle-one">✦</span>
+          <span class="login-sparkle login-sparkle-two">✧</span>
+          <svg class="login-garden-art" viewBox="0 0 520 420" role="presentation">
+            <defs>
+              <linearGradient id="login-sky" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#b9eaf4"/>
+                <stop offset="1" stop-color="#e8f5d6"/>
+              </linearGradient>
+              <linearGradient id="login-hill" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#a5df9a"/>
+                <stop offset="1" stop-color="#4cae78"/>
+              </linearGradient>
+              <filter id="login-shadow" x="-30%" y="-30%" width="160%" height="170%">
+                <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#3a7359" flood-opacity=".2"/>
+              </filter>
+            </defs>
+            <rect width="520" height="420" rx="34" fill="url(#login-sky)"/>
+            <circle class="login-sun-core" cx="405" cy="82" r="44" fill="#ffe17a"/>
+            <circle class="login-sun-halo" cx="405" cy="82" r="56" fill="none" stroke="#fff4c2" stroke-width="2" opacity=".8"/>
+            <g class="login-cloud login-cloud-one" fill="#fff" opacity=".8">
+              <path d="M75 102c0-12 10-21 22-21 8 0 15 5 18 12 4-4 9-6 15-6 12 0 21 9 21 21 0 2 0 5-1 7H78c-2-4-3-8-3-13z"/>
+            </g>
+            <g class="login-cloud login-cloud-two" fill="#fff" opacity=".8">
+              <path d="M301 145c0-8 7-14 15-14 6 0 11 3 14 8 3-3 6-4 10-4 8 0 15 7 15 15 0 2 0 3-1 5h-51c-1-3-2-6-2-10z"/>
+            </g>
+            <path class="login-hill-back" d="M0 278c93-49 164-37 241-4 85-54 177-55 279 1v145H0z" fill="#8bd49b"/>
+            <path class="login-hill-front" d="M0 330c88-44 157-35 239-4 93-47 183-48 281 0v94H0z" fill="url(#login-hill)"/>
+            <ellipse class="login-ground-shadow" cx="260" cy="373" rx="174" ry="24" fill="#397f63" opacity=".16"/>
+            <path class="login-grass-line" d="M75 364c51-27 100-23 142-5m93 1c49-22 94-22 135-3" fill="none" stroke="#d7efa9" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+            <g filter="url(#login-shadow)">
+              <g class="login-flower-left">
+                <path d="M166 315c3-51 0-80 2-118m0 98c-30-4-42-21-42-38 25 3 39 15 42 38zm2-31c29-6 42-22 42-39-25 4-39 17-42 39z" fill="#28865d"/>
+                <path d="M165 201c-5-13-4-28 3-39 12 9 18 22 17 36 11-2 23 3 30 12-10 10-24 13-38 8-11 5-25 3-35-6 6-9 14-13 23-11z" fill="#ff7298"/>
+                <circle cx="179" cy="211" r="10" fill="#ffd84d"/>
+              </g>
+              <g class="login-flower-right">
+                <path d="M334 333c-4-46 5-73 4-105m-2 80c-28-3-42-18-43-35 24 2 39 13 43 35zm3-28c28-7 40-22 40-38-24 5-38 17-40 38z" fill="#27885c"/>
+                <path d="M338 230c-4-12-3-25 3-36 11 8 16 19 16 32 10-2 20 2 26 10-9 9-21 12-34 7-10 5-22 3-31-5 5-8 12-11 20-8z" fill="#fff0a0"/>
+                <circle cx="352" cy="237" r="9" fill="#ff8f88"/>
+              </g>
+            </g>
+            <g fill="#ff5c87">
+              <circle cx="104" cy="319" r="7"/><circle cx="117" cy="319" r="7"/><circle cx="110" cy="312" r="7"/><circle cx="110" cy="326" r="7"/>
+              <circle cx="414" cy="314" r="6"/><circle cx="426" cy="314" r="6"/><circle cx="420" cy="308" r="6"/><circle cx="420" cy="320" r="6"/>
+            </g>
+            <g fill="#ffd84d"><circle cx="110" cy="319" r="3"/><circle cx="420" cy="314" r="3"/></g>
+            <g class="login-butterfly" filter="url(#login-shadow)">
+              <path d="M0 0c-28-30-54-9-33 10 11 10 25 7 33-1 8 8 22 11 33 1C54-9 28-30 0 0z" fill="#fff2a4"/>
+              <path d="M0-2v18" stroke="#49916a" stroke-width="4" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <p class="login-art-caption">RUANG KECIL UNTUK BERTUMBUH</p>
+        </div>
+
+        <div class="login-form-panel">
+          <p class="eyebrow eyebrow-green"><span class="eyebrow-dot"></span> KEBUNMU MENUNGGU</p>
+          <h1 id="participant-login-title">WELCOME,<br><span>GARDEN EXPLORER!</span></h1>
+          <p class="login-subtitle">Masukkan PIN peserta untuk masuk.</p>
+
+          <form class="participant-pin-form" id="participant-login-form" novalidate>
+            <label for="participant-pin">PIN peserta</label>
+            <div class="pin-input-wrap">
+              <span class="pin-input-icon" aria-hidden="true">✿</span>
+              <input id="participant-pin" name="participant-pin" type="password" placeholder="Masukkan PIN peserta" autocomplete="one-time-code" aria-describedby="pin-hint pin-feedback" required>
+              <button class="participant-pin-visibility" type="button" aria-label="Tampilkan PIN" aria-pressed="false">Tampilkan</button>
+            </div>
+            <p class="pin-hint" id="pin-hint">Belum menerima PIN? Hubungi panitia.</p>
+            <p class="pin-feedback" id="pin-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+            <button class="button button-green bloom-button" type="submit">MULAI PETUALANGAN <span class="button-arrow" aria-hidden="true">↗</span></button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff8e7">
+    <meta name="description" content="Mission 01 — kenali teman-teman di kelompok kebunmu.">
+    <title>Mission 01 — BLOOMS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="auth.js"></script>
+    <script>
+      if (!window.BloonsParticipantAuth.requireAuthentication()) {
+        document.documentElement.style.visibility = "hidden";
+      }
+    </script>
+    <script src="app.js" defer></script>
+  </head>
+  <body class="portal-page mission-one-page">
+    <a class="skip-link" href="#mission-01-main">Lewati ke konten utama Mission 01</a>
+    <header class="portal-header">
+      <nav class="portal-navigation page-shell" aria-label="Navigasi misi">
+        <a class="brand" href="participant-dashboard.html" aria-label="Kebun BLOOMS" data-page-transition>
+          <span class="brand-flower" aria-hidden="true">✿</span>
+          <span>BLOOMS<span class="brand-period">.</span></span>
+        </a>
+        <a class="mission-back-link" href="participant-dashboard.html" data-page-transition>
+          <span aria-hidden="true">←</span> KEMBALI KE KEBUNKU
+        </a>
+      </nav>
+    </header>
+
+    <main class="mission-one-main page-shell" id="mission-01-main">
+      <section class="mission-one-hero" aria-labelledby="mission-01-page-title">
+        <div>
+          <p class="participant-dashboard-kicker"><span></span> MISSION 01 <span aria-hidden="true">·</span> <span id="mission-01-page-subtitle">KNOW YOUR GARDEN</span></p>
+          <h1 id="mission-01-page-title">GETTING TO KNOW YOU</h1>
+          <p id="mission-01-page-description">Kenali teman-teman kelompokmu.</p>
+        </div>
+        <div class="mission-one-hero-flower" aria-hidden="true">✿</div>
+      </section>
+
+      <p class="mission-one-error" id="mission-01-error" role="alert" hidden></p>
+      <p class="mission-one-feedback" id="mission-01-feedback" role="status" aria-live="polite"></p>
+
+      <section class="mission-one-panel mission-one-intro" id="mission-01-intro" aria-labelledby="mission-01-intro-title" hidden>
+        <div class="mission-one-section-heading">
+          <span class="mission-one-section-icon" aria-hidden="true">❀</span>
+          <div>
+            <p class="dashboard-section-kicker">SAPAAN KECIL MEMBUKA KEAKRABAN</p>
+            <h2 id="mission-01-intro-title">Meet Your Garden Friends</h2>
+          </div>
+        </div>
+        <p class="mission-one-objective" id="mission-01-objective"></p>
+        <p class="mission-one-instructions" id="mission-01-instructions"></p>
+        <ol class="mission-one-steps">
+          <li><span>01</span><p>Temui anggota kelompokmu.</p></li>
+          <li><span>02</span><p>Tanyakan nama dan tanggal lahir mereka.</p></li>
+          <li><span>03</span><p>Pilih anggota, lalu masukkan jawabannya.</p></li>
+          <li><span>04</span><p>Ulangi hingga semua anggota dikenali.</p></li>
+        </ol>
+        <button class="button button-yellow mission-one-start-button" id="mission-01-start" type="button">MULAI MISI <span aria-hidden="true">→</span></button>
+        <p class="mission-one-paused-note" id="mission-01-paused-note" hidden>Misi ini sedang dijeda oleh panitia.</p>
+      </section>
+
+      <section class="mission-one-panel mission-one-empty-state" id="mission-01-group-required" aria-labelledby="mission-01-group-required-title" hidden>
+        <span aria-hidden="true">❀</span>
+        <h2 id="mission-01-group-required-title">Kelompok kebunmu masih disiapkan</h2>
+        <p>Kamu perlu bergabung dengan kelompok kebun sebelum memulai misi ini. Progres yang tersimpan akan tetap aman.</p>
+        <a class="button button-yellow" href="participant-dashboard.html" data-page-transition>KEMBALI KE KEBUNKU</a>
+      </section>
+
+      <section class="mission-one-panel mission-one-empty-state" id="mission-01-group-small" aria-labelledby="mission-01-group-small-title" hidden>
+        <span aria-hidden="true">✿</span>
+        <h2 id="mission-01-group-small-title">Kelompokmu masih bertumbuh</h2>
+        <p>Belum ada anggota lain yang bisa kamu kenali. Silakan kembali setelah teman-temanmu bergabung.</p>
+      </section>
+
+      <section class="mission-one-workspace" id="mission-01-workspace" aria-labelledby="mission-01-group-title" hidden>
+        <div class="mission-one-progress-card">
+          <div class="mission-one-progress-top">
+            <div>
+              <p class="dashboard-section-kicker">LANGKAH KECILMU</p>
+              <h2 id="mission-01-group-title">Kelompok Kebunmu</h2>
+              <p id="mission-01-group-name"></p>
+            </div>
+            <span class="mission-one-count-badge" id="mission-01-count">0 / 0</span>
+          </div>
+          <div class="participant-mission-progress-track mission-one-progress-track" id="mission-01-progress-track" role="progressbar" aria-label="Progres pengenalan teman di Mission 01" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+          <p class="mission-one-progress-copy" id="mission-01-progress-copy">0 dari 0 anggota kelompok dikenali</p>
+        </div>
+
+        <details class="mission-one-instructions-toggle">
+          <summary>Baca kembali petunjuk misi</summary>
+          <div>
+            <p id="mission-01-review-instructions"></p>
+            <p>Tanyakan nama lengkap, tempat lahir, dan tanggal lahir setiap anggota kelompok. Jawabanmu akan diperiksa tanpa menampilkan informasi yang benar.</p>
+          </div>
+        </details>
+
+        <p class="mission-one-paused-note mission-one-workspace-paused" id="mission-01-workspace-paused" hidden>Misi ini sedang dijeda. Progresmu tersimpan dan bisa ditinjau kembali.</p>
+        <div class="mission-one-member-section">
+          <div class="mission-one-member-heading">
+            <div><p class="dashboard-section-kicker">SAPA TEMAN-TEMANMU</p><h2>Anggota Kelompokmu</h2></div>
+            <span>Semua bertumbuh bersama.</span>
+          </div>
+          <ul class="mission-one-member-grid" id="mission-01-members" aria-label="Anggota kelompok kebunmu"></ul>
+        </div>
+
+        <section class="mission-one-complete" id="mission-01-complete" aria-labelledby="mission-01-complete-title" hidden>
+          <span class="mission-one-complete-flower" aria-hidden="true">✿</span>
+          <p class="dashboard-section-kicker">LIHAT KEBUNMU BERTUMBUH</p>
+          <h2 id="mission-01-complete-title">MISSION COMPLETE!</h2>
+          <p>Kamu berhasil mengenali semua anggota kelompok kebunmu. Senang sekali melihat kalian bertumbuh bersama.</p>
+          <a class="button button-yellow" href="participant-dashboard.html" data-page-transition>KEMBALI KE KEBUNKU</a>
+        </section>
+      </section>
+      <footer class="participant-dashboard-footer">BLOOMS <span aria-hidden="true">·</span> New Seasons to Bloom, New Stories to Tell</footer>
+    </main>
+
+    <dialog class="participant-dialog mission-one-dialog" id="mission-01-identify-dialog" aria-labelledby="mission-01-identify-title">
+      <form class="participant-dialog-form" id="mission-01-identify-form" novalidate>
+        <div class="participant-dialog-heading">
+          <div>
+            <p class="dashboard-section-kicker">KENALI KELOMPOK KEBUNMU</p>
+            <h2 id="mission-01-identify-title">Kenali Anggota Kelompok</h2>
+          </div>
+          <button class="participant-dialog-close" type="button" id="mission-01-dialog-close" aria-label="Tutup dialog">×</button>
+        </div>
+        <p class="mission-one-dialog-copy">Masukkan informasi yang disampaikan oleh anggota kelompokmu.</p>
+        <label class="participant-field" for="mission-01-full-name">
+          <span>Nama lengkap <b>*</b></span>
+          <input id="mission-01-full-name" name="fullName" type="text" maxlength="120" autocomplete="off" required>
+        </label>
+        <label class="participant-field" for="mission-01-place-of-birth">
+          <span>Tempat lahir <b>*</b></span>
+          <input id="mission-01-place-of-birth" name="placeOfBirth" type="text" maxlength="100" autocomplete="off" required>
+        </label>
+        <label class="participant-field" for="mission-01-date-of-birth">
+          <span>Tanggal lahir <b>*</b></span>
+          <input id="mission-01-date-of-birth" name="dateOfBirth" type="date" required>
+        </label>
+        <p class="mission-one-form-feedback" id="mission-01-form-feedback" role="status" aria-live="polite"></p>
+        <div class="participant-dialog-actions">
+          <button class="participant-secondary-button" type="button" id="mission-01-cancel">Batal</button>
+          <button class="button button-yellow participant-save-button" type="submit">PERIKSA JAWABAN</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
